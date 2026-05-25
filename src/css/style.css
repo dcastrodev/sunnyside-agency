@@ -1,0 +1,374 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap');
+
+/* FONTS 
+    font-family: "Fraunces"
+    font-weight: 700, 900;
+    font-family: "Barlow", sans-serif;
+    font-weight: 600;
+*/
+
+html{
+    scroll-behavior: smooth;
+}
+
+header{
+    display: flex;
+    align-items: center;
+    font-family: Barlow;
+    justify-content: space-between;
+    background-color: #3EBFFF;
+    padding: 43px;
+}
+
+header .logo img{
+    width: 160px;
+    transition: 0.2s ease-in-out;
+}
+
+header nav ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    font-size: 18px;
+}
+
+nav ul li a{
+    padding: 16px 23px;
+    font-weight: 500;
+    border-radius: 30px;
+    transition: 0.2s ease-in;
+}
+
+nav li a{
+    color: #fff;
+}
+
+nav ul .btn-contact a{
+    font-family: "Fraunces";
+    text-transform: uppercase;
+    background-color: #fff;
+    color: #000;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+nav li a:hover{
+    background-color: #ffffff5e;
+}
+
+header .logo img:hover{
+    filter: drop-shadow(0px 0px 5px #fff);
+}
+.btn-contact a:hover{
+    color: #fff;
+    background-color: #ffffff5e;
+}
+
+
+
+/* --------------------------- HERO -------------------- */
+
+.hero{
+    height: 100vh;
+    position: relative;
+    background: url('../images/desktop/image-hero.jpg') no-repeat center 83%;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+header:has(input:checked) .menu-mobile{
+    display: none;
+}
+
+.hero h1{
+    padding-top: 65px;
+    text-transform: uppercase;
+    font-family: "Fraunces";
+    font-size: 52px;
+    font-weight: 900;
+    letter-spacing: 10px;
+    color: #fff;
+}
+
+.hero img{
+    position: absolute;
+    top: 210px;
+    animation: arrowMoviment 0.6s ease-in-out infinite alternate;
+}
+
+
+/* ------------------ ABOUT --------------------- */
+
+
+#about{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, minmax(564px, auto));
+    justify-items: center;
+    align-items: center;
+        font-family: "Barlow", sans-serif;
+    font-weight: 600;
+    font-size: 17px;
+    color: var(--second-txt-about);
+}
+
+#about h2{
+    font-size: 40px;
+    font-family: "Fraunces";
+    font-weight: 900;
+    margin-bottom: 30px;
+    color: var(--primary-txt-about);
+}
+
+#about p{
+    line-height: 1.5;
+    margin-bottom: 40px;
+}
+
+#about .btn-copy{
+    display: inline-block;
+    position: relative;
+    font-family: 'Fraunces';
+    text-transform: uppercase;
+    font-size: 15px;
+    left: 5px;
+    font-weight: 900;
+    color: var( --primary-txt-about);
+}
+
+.btn-copy::before{
+    content: '';
+    z-index: -1;
+    position: absolute;
+    width: 115%;
+    height: 10px;
+    top: 12px;
+    left: -7px;
+    border-radius: 20px;
+    background-color:#FFD702;
+    transition: 0.3s ease-in-out;
+}
+
+.btn-copy:hover::before{
+    background-color: #F76E64;
+}
+
+
+#about div:nth-child(1), #about div:nth-child(4){
+    max-width: 427px;
+}
+
+
+#about div:nth-child(2){
+    background: url('../images/desktop/image-egg.jpg') no-repeat center center;
+    background-size: cover;
+    place-self: stretch;
+}
+#about div:nth-child(3){
+    background: url('../images/desktop/image-pink-cup.jpg') no-repeat center center;
+    background-size: cover;
+    place-self: stretch;
+}
+
+
+
+/* ------------------ SERVICES --------------------- */
+
+#services{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: minmax(564px, auto);
+}
+
+#services .service1{
+    background: url('../images/desktop/image-berries.jpg') no-repeat center center;
+    background-size: cover;
+}
+#services .service2{
+    background: url('../images/desktop/image-orange-fruit.jpg') no-repeat center center;
+    background-size: cover;
+}
+
+#services .service{
+    display: grid;
+    place-content: end center;
+}
+
+#services .service div{
+    max-width: 312px;
+   margin-bottom: 58px;
+}
+
+#services div h2{
+    font-size: 27px;
+    font-weight: 900;
+    font-family: 'Fraunces';
+    margin-bottom: 27px;
+}
+
+#services div p{
+    font-size: 15px;
+    line-height: 1.6;
+    font-weight: 600;
+    font-family: "Barlow", sans-serif;
+    
+}
+#services div{
+    text-align: center;
+}
+
+
+.service1 h2{
+    color: var(--service-h2-1);
+}
+ .service1 p{
+    color: var(--service-txt-1);
+}
+.service2 h2{
+    color: var(--service-h2-2);
+}
+.service2 p{
+    color: var(--service-txt-2);
+}
+
+
+
+
+/* ------------------ TESTIMONIALS --------------------- */
+
+.testimonials{
+    min-height: 728px;
+    display: grid;
+    place-content: center;
+    text-align: center;
+    
+}
+
+.testimonials h2{
+    font-family: "Fraunces";
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    font-size: 19px;
+    font-weight: 900;
+    color: var(--testimonials-title);
+    margin-bottom: 80px;
+}
+
+.testimonials img{
+    width: 67px;
+    border-radius: 50%;
+    margin-bottom: 50px;
+}
+
+.testimonials > div{
+    max-width: 1047px;
+    text-align: center;
+}
+.wrapper-testimonials{
+    display: flex;
+    gap: 30px;
+}
+
+.wrapper-testimonials div{
+    max-width: 337px;
+    font-size: 15px;
+}
+
+.testimonials > div p{
+    font-family: "Barlow", sans-serif;
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 1.8;
+    margin-bottom: 63px;
+    color: var(--testimonials-txt);
+}
+
+.testimonials .name{
+    font-weight: 900;
+    font-size: 17px;
+    margin-bottom: 10px;
+    font-family: "Fraunces";
+    color: var(--testimonials-name);
+}
+
+.testimonials .profession{
+    font-family: "Barlow", sans-serif;
+    font-size: 13px;
+    color: var(--testimonials-txt);
+    font-weight: 500;
+}
+
+
+/* ------------------ PROJECTS --------------------- */
+#projects{
+    display: grid;
+    grid-template-columns: repeat(4, minmax(100px, 1fr));
+
+}
+
+#projects div img{
+    width: 100%;
+    height: 100%;
+}
+
+#projects div{
+    transition: 0.2s;
+}
+
+#projects div:hover{
+    filter: opacity(0.8);
+}
+
+
+
+
+/* ------------------ FOOTER --------------------- */
+
+footer{
+    font-family: barlow;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    background-color: #90D4C5;
+}
+
+footer h2{
+    font-size: 34px;
+    font-weight: 900;
+    color: var(--footer-title);
+    margin: 55px 0px 40px;
+}
+
+footer .page-links-footer li{
+    display: inline-block;
+    margin: 0px 25px 80px;
+    font-weight: 600;
+    font-size: 17px;
+}
+
+footer #social-links li{
+    margin: 0px 13px 60px;
+    display: inline-block;
+}
+
+footer li a{
+    color: var(--footer-txt);
+    transition: 0.2s;
+}
+
+footer li:hover a{
+    color: #fff;
+}
+
+footer #social-links li:hover a{
+    filter: brightness(0) invert();
+}
+
+
+
+

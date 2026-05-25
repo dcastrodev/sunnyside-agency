@@ -1,0 +1,286 @@
+
+/* ------------------------ Ultrawide (1750px)---------------- */
+
+@media (min-width: 1750px){
+  #about div:nth-child(2){
+    background: #FED409 url('../images/desktop/image-egg.jpg') no-repeat center center;
+    background-size: contain;
+}
+
+#about div:nth-child(3){
+      background: #FD735C url('../images/desktop/image-pink-cup.jpg') no-repeat center center;
+      background-size: contain;
+}
+
+#services .service1{
+      background: #90D4C7 url('../images/desktop/image-berries.jpg') no-repeat center center;
+    background-size: contain;
+}
+
+#services .service2{
+      background: #5DC6FD url('../images/desktop/image-orange-fruit.jpg') no-repeat center center;
+    background-size: contain;
+}
+
+}
+
+
+/* ---------------------- 900px --------------------------- */
+
+
+@media (max-width: 900px) {
+  header .menu-desktop {
+    display: none;
+  }
+
+  header .burgerBtn {
+    display: block;
+  }
+
+  header .symbolBurger {
+    display: block;
+  }
+
+  header:has(input:checked) .menu-mobile {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .hero {
+    height: 80vh;
+    text-align: center;
+    background: #3ebfff url("../images/desktop/image-hero.jpg") no-repeat center
+      100%;
+    background-size: 150%;
+  }
+
+  .hero h1 {
+    font-size: 40px;
+    letter-spacing: 8px;
+  }
+
+  .hero img {
+    width: 40px;
+  }
+
+  #about {
+    grid-template-columns: minmax(100px, 1fr);
+    grid-template-rows: repeat(4, minmax(400px, auto));
+    text-align: center;
+  }
+
+  #about div:nth-child(2) {
+    background: #fdd10f url("../images/desktop/image-egg.jpg") no-repeat center
+      center;
+    background-size: 90%;
+    place-self: stretch;
+  }
+  #about div:nth-child(3) {
+    background: #fd7668 url("../images/desktop/image-pink-cup.jpg") no-repeat
+      center center;
+
+    background-size: 90%;
+    place-self: stretch;
+  }
+
+  #about h2 {
+    font-size: 30px;
+  }
+
+  #about .copywriting {
+    width: 300px;
+  }
+
+  #about div:nth-child(1),
+  #about div:nth-child(4) {
+    max-width: 100%;
+  }
+
+  #about div:nth-child(2) {
+    order: -1;
+  }
+
+  #services {
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(2, minmax(600px, auto));
+  }
+  
+
+  #projects {
+    grid-template-columns: repeat(2, minmax(50%, 1fr));
+  }
+
+  .testimonials .wrapper-testimonials {
+    flex-direction: column;
+  }
+
+  .wrapper-testimonials {
+    gap: 70px;
+  }
+
+  .testimonials h2 {
+    margin-top: 65px;
+    margin-bottom: 66px;
+    font-size: 15px;
+  }
+
+  .testimonials img {
+    width: 70px;
+    margin-bottom: 27px;
+  }
+
+  .testimonials > div {
+    max-width: 330px;
+  }
+
+  .testimonials > div p {
+    font-size: 18px;
+    margin-bottom: 32px;
+  }
+  .testimonials .name {
+    margin-bottom: 13px;
+  }
+
+  .testimonials {
+    padding-bottom: 92px;
+  }
+
+  footer h2 {
+    font-size: 36px;
+    margin: 55px 0px 41px;
+  }
+
+  footer .page-links-footer li {
+    margin: 0px 30px 90px;
+  }
+
+  footer #social-links li {
+    margin: 0px 13px 80px;
+  }
+}
+
+/* ----------------------------- 568px / 690px ----------------------------- */
+
+@media (min-width: 568px) and (max-width: 690px) {
+  .hero h1 {
+    width: 60%;
+  }
+
+
+}
+
+/* ----------------------------- 565px  ----------------------------- */
+
+@media (max-width: 490px) {
+  .hero {
+    /* height: 78vh; */
+    height: 70vh;
+    text-align: center;
+    background: #3ebfff url("../images/mobile/image-header.jpg") no-repeat
+      center 100%;
+    background-size: 100%;
+  }
+
+  .menu-mobile{
+    background: url(../images/mobile/cartoonBoxSmall.png) no-repeat center center;
+    background-size: 100% 87%;
+}
+
+
+  .hero h1 {
+    font-size: 38px;
+    width: 80%;
+  }
+
+  #about div:nth-child(2) {
+    background: url("../images/mobile/image-egg.jpg") no-repeat center center;
+    background-size: cover;
+  }
+  #about div:nth-child(3) {
+    background: url("../images/mobile/image-pink-cup.jpg") no-repeat center center;
+    background-size: cover;
+  }
+
+  #services .service1{
+    background: url('../images/mobile/image-berries.jpg') no-repeat center top;
+    background-size: 100%;
+  }
+  #services .service2{
+    background: url('../images/mobile/image-orange-fruit.jpg') no-repeat center top;
+    background-size: 100%;
+  }
+
+
+
+}
+
+/* -------------------------------- Mobile M (380px)  ------------------------------- */
+
+@media (max-width: 380px) {
+  .hero h1 {
+    font-size: 35px;
+  }
+
+  .hero img {
+    width: 38px;
+  }
+
+
+  #services {
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(2, minmax(550px, auto));
+  }
+
+  #services .service1 {
+    background: #99d9cb url("../images/mobile/image-berries.jpg") no-repeat top
+      center;
+    background-size: 100%;
+  }
+  #services .service2 {
+    background: #5ccafd url("../images/mobile/image-orange-fruit.jpg")
+      no-repeat top center;
+    background-size: 100%;
+  }
+
+  footer .page-links-footer li {
+    margin: 0px 20px 80px;
+  }
+}
+
+/* -------------------------------- Mobile S (330px)  ------------------------------- */
+
+@media (max-width: 330px) {
+  header .burgerBtn label.symbolBurger {
+    width: 35px;
+    height: 35px;
+  }
+
+  span,
+  .symbolBurger span::before,
+  .symbolBurger span::after {
+    height: 2px;
+  }
+
+  .menu-mobile {
+    top: 300px;
+  }
+
+  .hero h1 {
+    font-size: 29px;
+  }
+
+  .hero img {
+    width: 35px;
+  }
+
+  #services {
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(2, minmax(500px, auto));
+  }
+
+
+  footer .page-links-footer li {
+    margin: 0px 18px 80px;
+  }
+}

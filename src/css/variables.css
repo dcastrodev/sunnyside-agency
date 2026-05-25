@@ -1,0 +1,16 @@
+:root{
+    --bcg-color-header: hsla(199.9, 100%, 62.16%, 1);
+    --copy-color-about: hsla(25.71, 100%, 98.63%, 1);
+    --primary-txt-about: hsla(212.9, 31.31%, 19.41%, 1);
+    --second-txt-about: hsla(246, 4%, 50.98%, 1);
+    --service-h2-1: hsla(166.15, 42.62%, 23.92%, 1);
+    --service-txt-1: hsla(165.76, 37.58%, 30.78%, 1);
+    --service-h2-2: hsla(199.74, 55.07%, 27.06%, 1);
+    --service-txt-2: hsla(199.5, 85.71%, 27.45%, 1);
+    --testimonials-title: hsla(225, 2.25%, 65.1%, 1);
+    --testimonials-txt: hsla(205.71, 3.63%, 37.84%, 1);
+    --testimonials-name: hsla(213, 30.3%, 12.94%, 1);
+    --testimonials-profession: hsla(40, 1.71%, 65.69%, 1);
+    --footer-title: hsla(166.67, 45.57%, 30.98%, 1);
+    --footer-txt: hsla(166.76, 35.42%, 37.65%, 1);
+}
